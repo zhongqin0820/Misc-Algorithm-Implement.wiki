@@ -11,8 +11,8 @@
 
 ## 单变量：Univariate
 主要有四个函数：
-- `df.plot.bar()`：条状
-- `df.plot.line()`：线状
+- `df.plot.bar()`：条状，在方法中指定`x`, `y`轴
+- `df.plot.line()`：线状，在方法中指定`x`, `y`轴
 - `df.plot.area()`：面积
 - `df.plot.hist()`：直方图
 
