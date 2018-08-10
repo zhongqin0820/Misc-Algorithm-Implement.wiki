@@ -27,7 +27,11 @@
 - `color`
 - `fontsize`
 - `title`
+- `ax`：与`subplots`中定义的指定图表对应！
 - `... ...`
+
+## Subplots
+`subplots`接收两个参数：行数,列数
 
 # 注意事项
 使用jupyter进行可视化的时候，一定注意包含如下代码。
