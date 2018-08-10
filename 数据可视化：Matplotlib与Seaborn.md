@@ -16,7 +16,7 @@
 - `df.plot.area()`：面积
 - `df.plot.hist()`：直方图
 
-## 多变量：Bivariate
+## 双变量：Bivariate
 - `df.plot.scatter()`：在方法中指定`x`, `y`轴
 - `df.plot.hex()`：在方法中指定`x`, `y`轴
 - `df.plot.bar(stacked=True)`
@@ -32,6 +32,13 @@
 
 ## Subplots
 `subplots`接收两个参数：行数,列数
+
+## 多变量：Multivariate
+- `df.plot.scatter()`
+- `df.plot.box()`
+- `sns.heatmap`
+- `pd.plotting.parallel_coordinates`
+
 
 # 注意事项
 使用jupyter进行可视化的时候，一定注意包含如下代码。
