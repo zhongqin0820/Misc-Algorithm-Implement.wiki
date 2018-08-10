@@ -1,6 +1,11 @@
 # 创建日期
 20180808
 
+# 学习资料
+- [ ] [writing modern idiomatic pandas](https://tomaugspurger.github.io/modern-1-intro.html)
+- [x] [Learning in Kaggle:pandas](https://www.kaggle.com/learn/pandas)
+- [x] ~~[Importing & Cleaning Data with Python](https://www.datacamp.com/tracks/importing-cleaning-data-with-python)~~
+
 # Learning in Kaggle
 ## pandas
 ### 数据索引
@@ -42,9 +47,8 @@
 参考每个操作一行，使用圆括号括起来。
 
 # Importing & Cleaning Data with Python
-[在线学习网址：DataCamp](https://www.datacamp.com/tracks/importing-cleaning-data-with-python)
+- [x] ~~[在线学习网址：DataCamp](https://www.datacamp.com/tracks/importing-cleaning-data-with-python)~~
 
-# Part 1
 ## The importance of flat files in data science
 ### 名词
 - header
@@ -77,9 +81,8 @@ data.head()
 data_array = data.values
 ```
 
-## Data analysis packages in Python
-
-For data analysis in Python, we recommend several packages (all included in the Spyder platform):
+## 数据分析师常用python包
+[Python for Data Analysis](http://shop.oreilly.com/product/0636920023784.do)值得一读。
 
 - NumPy: the fundamental package for scientific computing
 - matplotlib: the most popular Python library for producing plots and other 2D data visualizations
@@ -87,4 +90,3 @@ For data analysis in Python, we recommend several packages (all included in the 
 - SciPy: a collection of packages addressing a number of different standard problem domains in scientific computing
 - sklearn: machine learning in Python
 
-You’ll also find the book Python for Data Analysis (http://shop.oreilly.com/product/0636920023784.do) helpful.
