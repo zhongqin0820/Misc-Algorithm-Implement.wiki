@@ -22,6 +22,13 @@
 - `df.plot.bar(stacked=True)`
 - `df.plot.line()`
 
+## Styling
+- `figsize`
+- `color`
+- `fontsize`
+- `title`
+- `... ...`
+
 # 注意事项
 使用jupyter进行可视化的时候，一定注意包含如下代码。
 ```jupyter
