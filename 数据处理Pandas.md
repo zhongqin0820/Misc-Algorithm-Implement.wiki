@@ -7,6 +7,11 @@
 - [x] ~~[Importing & Cleaning Data with Python](https://www.datacamp.com/tracks/importing-cleaning-data-with-python)~~
 
 # Learning in Kaggle
+## 特征工程
+- [ ] [Introduction: Manual Feature Engineering](https://www.kaggle.com/willkoehrsen/introduction-to-manual-feature-engineering)
+- [ ] [Introduction: Manual Feature Engineering (part two)](https://www.kaggle.com/willkoehrsen/introduction-to-manual-feature-engineering-p2)
+- [ ] [Introduction: Feature Selection](https://www.kaggle.com/willkoehrsen/introduction-to-feature-selection)
+
 ## pandas
 ### 数据索引
 `pandas`有两种方式进行数据索引. 其中，`loc`和`iloc`都是行优先规则。不同的是，iloc因为是按照索引下表的方式，所以它是从0开始计算，而loc则不是...
