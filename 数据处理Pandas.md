@@ -38,6 +38,9 @@
 #### merge
 `merge`能够实现的，`join`都可以做到...
 
+### chaining
+参考每个操作一行，使用圆括号括起来。
+
 # Importing & Cleaning Data with Python
 [在线学习网址：DataCamp](https://www.datacamp.com/tracks/importing-cleaning-data-with-python)
 
