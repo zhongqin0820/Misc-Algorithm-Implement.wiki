@@ -8,9 +8,15 @@
 
 # Learning in Kaggle
 ## 特征工程
+- [x] [Introduction: Home Credit Default Risk Competition](https://www.kaggle.com/willkoehrsen/start-here-a-gentle-introduction/)
 - [ ] [Introduction: Manual Feature Engineering](https://www.kaggle.com/willkoehrsen/introduction-to-manual-feature-engineering)
 - [ ] [Introduction: Manual Feature Engineering (part two)](https://www.kaggle.com/willkoehrsen/introduction-to-manual-feature-engineering-p2)
-- [ ] [Introduction: Feature Selection](https://www.kaggle.com/willkoehrsen/introduction-to-feature-selection)
+- [ ] [Introduction to Automated Feature Engineering](https://www.kaggle.com/willkoehrsen/automated-feature-engineering-basics)
+- [ ] [Advanced Automated Feature Engineering](https://www.kaggle.com/willkoehrsen/tuning-automated-feature-engineering-exploratory)
+- [x] [Introduction: Feature Selection](https://www.kaggle.com/willkoehrsen/introduction-to-feature-selection)
+- [ ] [Intro to Model Tuning: Grid and Random Search](https://www.kaggle.com/willkoehrsen/intro-to-model-tuning-grid-and-random-search)
+- [ ] [Automated Model Tuning](https://www.kaggle.com/willkoehrsen/automated-model-tuning)
+- [ ] [Model Tuning Results](https://www.kaggle.com/willkoehrsen/model-tuning-results-random-vs-bayesian-opt/notebook)
 
 ## pandas
 ### 数据索引
