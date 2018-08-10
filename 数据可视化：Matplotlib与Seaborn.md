@@ -5,6 +5,10 @@
 - [ ] [Data visualization](https://www.kaggle.com/learn/data-visualisation)
 
 # pandas中的数据可视化
+遇到数据，想要分析其分布时，应该首先考虑一下用可视化的方法进行观察。
+
+只要是DataFrame类型的数据都可以`plot`，并且对应`plot`的方法有多种，选择适合观察的方法即可。
+
 ## 单变量：Univariate
 主要有四个函数：
 - `df.plot.bar()`：条状
