@@ -86,6 +86,7 @@ data_array = data.values
 
 - NumPy: the fundamental package for scientific computing
 - matplotlib: the most popular Python library for producing plots and other 2D data visualizations
+- seaborn: 另一个可视化工具
 - pandas: a library providing high-performance, easy-to-use data structures and data analysis tools
 - SciPy: a collection of packages addressing a number of different standard problem domains in scientific computing
 - sklearn: machine learning in Python
