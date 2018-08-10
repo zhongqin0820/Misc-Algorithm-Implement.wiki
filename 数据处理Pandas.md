@@ -24,6 +24,20 @@
 - `isnull()`表示缺省则为`True`，配合`fillna()`使用
 - `notnull()`
 
+### combining
+需要注意的是，不论如何操作，都需要重新赋值才会生效...
+
+#### concat
+连接，类似`list.concat()`；当数据有相同字段的时候很有用。
+
+#### join
+`join`操作只需要一个索引下表的名字相同就可以进行连接了...
+
+使用`lsuffix`和`rsuffix`进行对相同的索引下表重命名。
+
+#### merge
+`merge`能够实现的，`join`都可以做到...
+
 # Importing & Cleaning Data with Python
 [在线学习网址：DataCamp](https://www.datacamp.com/tracks/importing-cleaning-data-with-python)
 
