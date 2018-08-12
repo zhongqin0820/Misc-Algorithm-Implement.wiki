@@ -2,7 +2,7 @@
 20180810
 
 # 学习资料
-- [ ] [Data visualization](https://www.kaggle.com/learn/data-visualisation)
+- [x] [Data visualization](https://www.kaggle.com/learn/data-visualisation)
 
 # pandas中的数据可视化
 遇到数据，想要分析其分布时，应该首先考虑一下用可视化的方法进行观察。
